@@ -27,6 +27,18 @@ I'm a software developer passionate about building modern web applications, back
 `JavaScript` · `TypeScript` · `Node.js` · `PHP` · `Laravel` · `Python`  
 `HTML` · `CSS` · `SQL` · `Git` · `Docker` · `Linux`
 
+## Selected Projects
+
+| Project | What it does |
+| --- | --- |
+| [SVU LREC Cloud Engine](https://github.com/hussamalbarouki/svu-lrec-engine) | Cloud-based conversion of recorded LREC lectures into MP4. |
+| [ComfyUI Image Editor](https://github.com/hussamalbarouki/pic) | Arabic web interface for AI-assisted image inpainting. |
+| [Facebook Intelligence Platform](https://github.com/hussamalbarouki/facebook-intelligence-platform) | Self-hosted, read-only API gateway for accessible Facebook content. |
+| [Facebook Intelligence Engine](https://github.com/hussamalbarouki/facebook-intelligence-engine) | Experimental browser-based extraction engine with explicit data-coverage limitations. |
+| [Library Management System](https://github.com/hussamalbarouki/IPG203_LibrarySystem) | C# console project demonstrating object-oriented programming. |
+
+These repositories include personal projects, experiments, and coursework. See each README for its scope and deployment requirements.
+
 ## Collaboration
 
 I'm interested in collaborating on software development, open-source projects, AI integrations, and innovative digital products.
